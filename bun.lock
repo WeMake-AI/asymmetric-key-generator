@@ -4,7 +4,7 @@
     "": {
       "name": "asymmetric-key-generator",
       "dependencies": {
-        "electron-util": "^0.18.1",
+        "electron-util": "^1.0.0",
         "tar": "^7.4.3",
       },
       "devDependencies": {
@@ -329,7 +329,7 @@
 
     "electron-publish": ["electron-publish@26.0.11", "", { "dependencies": { "@types/fs-extra": "^9.0.11", "builder-util": "26.0.11", "builder-util-runtime": "9.3.1", "chalk": "^4.1.2", "form-data": "^4.0.0", "fs-extra": "^10.1.0", "lazy-val": "^1.0.5", "mime": "^2.5.2" } }, "sha512-a8QRH0rAPIWH9WyyS5LbNvW9Ark6qe63/LqDB7vu2JXYpi0Gma5Q60Dh4tmTqhOBQt0xsrzD8qE7C+D7j+B24A=="],
 
-    "electron-util": ["electron-util@0.18.1", "", { "dependencies": { "electron-is-dev": "^3.0.1", "new-github-issue-url": "^1.0.0" } }, "sha512-Ew1h+lDYUlGUnOQNDRo87dJDPW4R7MK2PTLbzb4nHnbFEMytTlPjxFgTfZieq1pGIdhSrDWINtXNhvp6lUEH1Q=="],
+    "electron-util": ["electron-util@1.0.0", "", { "dependencies": { "electron-is-dev": "^3.0.1", "new-github-issue-url": "^1.1.0" } }, "sha512-aOuxp70fhKAnBE7zTvgSJbtpb+GBfho3luh43oh5UZKpFViCUA+T5eQ/OY267tvmNusrcho4TNlyAZaQwucg9w=="],
 
     "emoji-regex": ["emoji-regex@8.0.0", "", {}, "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A=="],
 
