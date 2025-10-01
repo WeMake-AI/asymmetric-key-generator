@@ -40,7 +40,7 @@
     "prettier": "^3.6.2"
   },
   "dependencies": {
-    "electron-util": "^0.18.1",
+    "electron-util": "^1.0.0",
     "tar": "^7.4.3"
   },
   "prettier": {
